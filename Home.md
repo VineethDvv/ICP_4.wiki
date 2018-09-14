@@ -11,3 +11,22 @@ The above part shows the java which contains the logout method, which is trigger
 code snippet 4: ![](https://github.com/VineethDvv/ICP_4/blob/master/Code%20Snippet%204.PNG)
 The above code contains the API part and how the coce the words are assigned to the API
 
+Screen Shot 1: ![](https://github.com/VineethDvv/ICP_4/blob/master/Login%20page.jpeg)
+The launch page or Login page which is displaed  when the application is opened.
+Screen shot 2: ![](https://github.com/VineethDvv/ICP_4/blob/master/Login%20page%20Credentials.jpeg)
+Login page with credentials.
+Screen shot 3: ![](https://github.com/VineethDvv/ICP_4/blob/master/Translate%20page.jpeg)
+The translate page of the application, which contains spinner button and text field.
+Screen shot 4: ![](https://github.com/VineethDvv/ICP_4/blob/master/Tamil%20Selected.jpeg) 
+Selecting tamil to the spinner(drop down)
+Screen shot 5: ![](https://github.com/VineethDvv/ICP_4/blob/master/Telugu.jpeg)
+Selecting telugu to the spinner(drop down)
+Screen shot 6: ![](https://github.com/VineethDvv/ICP_4/blob/master/Malyalam%20Selected.jpeg)
+Selecting malyalam to the spinner(drop down)
+Screen shot 7: ![](https://github.com/VineethDvv/ICP_4/blob/master/Urdu%20Selected.jpeg)
+Selecting urdu to the spinner(drop down)
+
+
+
+
+
