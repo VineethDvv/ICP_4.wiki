@@ -39,6 +39,25 @@ Selecting malyalam to the spinner(drop down)
 Screen shot 7: ![](https://github.com/VineethDvv/ICP_4/blob/master/Urdu%20Selected.jpeg)
 Selecting urdu to the spinner(drop down)
 
+Definitions-
+
+Linear Layout: The layout arranges the widgets in the linear order or vertically in single row.
+
+relative Layout: It display the objects relative that is with respective to the other objects.
+
+framed layout: It is used to reserve a block of area to display a single item.
+
+Contraint Layout: ConstraintLayout allows us to create large and complex layouts with a flat view hierarchy.
+
+Implicit  and explicit intents: An application can define the target component directly in the intent and Explicit intents explicitly define the component which should be called by the Android system by using the Java class as identifier.
+
+Does Android Application has main function?
+
+In Java we need a main method to run the program because during execution the byte code of the Java virtual machine will search for the main method and starts executing it, when coming to the android in the case of Android, the dalvik virtual machine is designed in such a way that the main execution is within the framework.
+
+
+
+
 
 
 
